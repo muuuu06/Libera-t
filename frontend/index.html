@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Libera-te — Suelta lo que llevas dentro</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Navbar fija -->
+  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top py-3">
+    <div class="container-xl gap-3">
+      <a class="navbar-brand brand-badge fw-black text-uppercase" href="/">
+        LIBERA-TE
+      </a>
+
+      <form class="flex-grow-1 search-pill-wrap" id="navbarSearchForm" role="search">
+        <div class="input-group search-pill">
+          <input
+            type="search"
+            id="navbarSearchInput"
+            class="form-control border-0 bg-transparent ps-4"
+            placeholder="Busca historias de trabajo, deporte, estudios..."
+            aria-label="Buscar confesiones"
+          />
+          <button class="btn border-0 pe-3 text-secondary" type="submit" title="Buscar">
+            🔍
+          </button>
+        </div>
+      </form>
+
+      <div class="d-flex align-items-center gap-2 gap-md-3 ms-auto" id="navAuthActions">
+        <a href="login.html" class="nav-link-upper" id="navLoginLink">INICIAR SESIÓN</a>
+        <a href="login.html#register" class="nav-link-upper d-none d-sm-inline" id="navRegisterLink">
+          REGISTRARSE
+        </a>
+        <a href="#publicar-confesion" class="btn btn-cta-outline rounded-pill px-3 py-2 fw-bold text-uppercase">
+          LIBERARME
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero amplio con mensaje potente -->
+  <header class="hero-brainly py-5 py-lg-6">
+    <div class="container-xl py-3 py-lg-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <span class="badge rounded-pill bg-white text-primary px-3 py-2 fw-bold mb-3 shadow-sm">
+            Comunidad anónima • Sin filtros ni juicios
+          </span>
+          <h1 class="hero-title fw-black mb-3">
+            No te lo guardes más.<br />Suéltalo y respira.
+          </h1>
+          <p class="hero-subtitle mb-4">
+            En <strong>Libera-te</strong> siempre hay alguien que entiende por lo que estás
+            pasando. Lee experiencias reales sobre trabajo, deporte, estudios o vida diaria, y
+            comparte tu historia cuando estés listo.
+          </p>
+
+          <form class="hero-search-pill d-flex align-items-center bg-white rounded-pill p-2 shadow" id="heroSearchForm">
+            <input
+              type="text"
+              id="heroSearchInput"
+              class="form-control border-0 shadow-none ps-3 fs-6"
+              placeholder="Ej: primer día de trabajo, ansiedad antes de competir, universidad..."
+            />
+            <button type="submit" class="btn btn-dark rounded-circle hero-search-btn flex-shrink-0" title="Buscar">
+              🔍
+            </button>
+          </form>
+
+          <div class="d-flex flex-wrap align-items-center gap-3 mt-4 text-dark small fw-semibold">
+            <span>🔥 +120 historias compartidas</span>
+            <span>•</span>
+            <span>💬 Consejos reales de la comunidad</span>
+            <span>•</span>
+            <span>🔒 Publicación protegida por cuenta</span>
+          </div>
+        </div>
+
+        <!-- Tarjetas flotantes de vista previa en el hero -->
+        <div class="col-lg-5 d-none d-lg-block">
+          <div class="hero-showcase d-flex flex-column gap-3">
+            <div class="hero-quote-card p-4 rounded-4 shadow-sm">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge rounded-pill text-bg-primary">💼 Trabajo</span>
+                <small class="text-muted">Hace 12 min</small>
+              </div>
+              <p class="mb-2 fw-medium">
+                “Hoy cumplí mi primer mes en almacén y logística. Al inicio sentía que no daba abasto con los inventarios, pero ya agarré el ritmo.”
+              </p>
+              <small class="text-primary fw-semibold">💬 8 personas comentaron esto</small>
+            </div>
+
+            <div class="hero-quote-card p-4 rounded-4 shadow-sm ms-4">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge rounded-pill text-bg-success">⚽ Deporte</span>
+                <small class="text-muted">Hace 35 min</small>
+              </div>
+              <p class="mb-2 fw-medium">
+                “Volví a entrenar después de 6 meses lesionado. Me cansé a los 15 minutos, pero salir de la cancha con la mente despejada no tiene precio.”
+              </p>
+              <small class="text-success fw-semibold">💬 14 personas comentaron esto</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Barra de exploración por temas -->
+  <section class="bg-white border-bottom py-4">
+    <div class="container-xl">
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
+        <div>
+          <span class="text-uppercase small fw-bold text-muted d-block">Explora por tema</span>
+          <h2 class="h5 fw-bold mb-0">¿Sobre qué quieres leer hoy?</h2>
+        </div>
+
+        <div class="d-flex flex-wrap gap-2" id="topicPills">
+          <button type="button" class="btn topic-pill active" data-topic="Todos">🌟 Todos</button>
+          <button type="button" class="btn topic-pill" data-topic="Trabajo">💼 Trabajo</button>
+          <button type="button" class="btn topic-pill" data-topic="Deporte">⚽ Deporte</button>
+          <button type="button" class="btn topic-pill" data-topic="Estudios">📚 Estudios</button>
+          <button type="button" class="btn topic-pill" data-topic="Relaciones">💬 Relaciones</button>
+          <button type="button" class="btn topic-pill" data-topic="Desahogo">🌿 Desahogo</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contenido principal: Feed amplio + Panel de publicación -->
+  <main class="container-xl py-5">
+    <div class="row g-4">
+      <!-- Columna izquierda: Publicar (bloqueado si no hay sesión) -->
+      <div class="col-lg-4" id="publicar-confesion">
+        <div class="card border-0 shadow-sm rounded-4 sticky-lg-top" style="top: 5.5rem;">
+          <div class="card-body p-4">
+            <div class="d-flex align-items-center justify-content-between mb-2">
+              <h2 class="h5 fw-bold mb-0">Libera lo que sientes</h2>
+              <span class="badge rounded-pill bg-light text-dark border" id="sessionStatusBadge">
+                Invitado
+              </span>
+            </div>
+
+            <!-- Estado cuando NO ha iniciado sesión -->
+            <div id="authGateBox" class="auth-gate-box p-4 rounded-4 text-center my-2">
+              <div class="fs-2 mb-2">🔐</div>
+              <h3 class="h6 fw-bold mb-2">Inicia sesión para publicar</h3>
+              <p class="small text-muted mb-3">
+                Puedes leer todas las historias libremente, pero para publicar o comentar necesitas entrar con tu cuenta.
+              </p>
+              <div class="d-grid gap-2">
+                <a href="login.html" class="btn btn-primary rounded-pill fw-bold">
+                  Iniciar sesión
+                </a>
+                <a href="login.html#register" class="btn btn-outline-secondary rounded-pill btn-sm fw-semibold">
+                  Crear cuenta gratis
+                </a>
+              </div>
+            </div>
+
+            <!-- Formulario visible SOLO cuando hay sesión activa -->
+            <div id="authenticatedFormWrap" class="d-none">
+              <p class="text-muted small mb-3">
+                Publicando como <strong id="currentUserName">Usuario</strong>. Elige el tema y suelta tu historia.
+              </p>
+
+              <div id="formAlert" class="alert d-none small" role="alert"></div>
+
+              <form id="confessionForm">
+                <div class="mb-3">
+                  <label for="confessionCategory" class="form-label small fw-semibold">Tema</label>
+                  <select id="confessionCategory" class="form-select rounded-3">
+                    <option value="Trabajo">💼 Trabajo</option>
+                    <option value="Deporte">⚽ Deporte</option>
+                    <option value="Estudios">📚 Estudios</option>
+                    <option value="Relaciones">💬 Relaciones</option>
+                    <option value="Desahogo">🌿 Desahogo</option>
+                  </select>
+                </div>
+
+                <div class="mb-3">
+                  <label for="confessionTitle" class="form-label small fw-semibold">
+                    Título <span class="text-muted fw-normal">(editable o sugerido)</span>
+                  </label>
+                  <div class="input-group input-group-sm">
+                    <input
+                      type="text"
+                      id="confessionTitle"
+                      name="titulo"
+                      class="form-control rounded-start-3"
+                      maxlength="160"
+                      placeholder="Ej. Me cuesta seguir el ritmo en los entrenamientos"
+                      autocomplete="off"
+                    />
+                    <button
+                      type="button"
+                      id="btnResetTitleAuto"
+                      class="btn btn-outline-secondary rounded-end-3"
+                      title="Sugerir título desde tu historia"
+                    >
+                      Auto
+                    </button>
+                  </div>
+                  <div class="d-flex justify-content-between mt-1">
+                    <small id="titleHint" class="text-muted" style="font-size: 0.75rem;">
+                      Sugerencia automática activa mientras escribes.
+                    </small>
+                    <small id="titleCounter" class="text-muted" style="font-size: 0.75rem;">0 / 160</small>
+                  </div>
+                </div>
+
+                <div class="mb-2">
+                  <label for="confessionText" class="form-label small fw-semibold">Tu historia</label>
+                  <textarea
+                    id="confessionText"
+                    class="form-control rounded-3"
+                    rows="5"
+                    maxlength="800"
+                    placeholder="Hoy me gustaría liberar que..."
+                    required
+                  ></textarea>
+                </div>
+
+                <div class="d-flex justify-content-between align-items-center small text-muted mb-3">
+                  <span>Comunidad respetuosa</span>
+                  <span id="charCounter">0 / 800</span>
+                </div>
+
+                <button type="submit" id="submitConfessionBtn" class="btn btn-primary w-100 rounded-pill py-2 fw-bold">
+                  Publicar en Libera-te
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Columna derecha: Listado de confesiones -->
+      <div class="col-lg-8">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+          <div>
+            <h2 class="h4 fw-bold mb-0" id="feedHeading">Historias de la comunidad</h2>
+            <small class="text-muted" id="feedCountLabel">Cargando publicaciones...</small>
+          </div>
+
+          <div class="d-flex gap-2">
+            <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3 d-none" id="clearSearchBtn">
+              Limpiar filtros ✕
+            </button>
+            <select id="sortFilter" class="form-select form-select-sm rounded-pill w-auto">
+              <option value="recent">Más recientes</option>
+              <option value="oldest">Más antiguas</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="confessionsFeed" class="d-flex flex-column gap-3"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-white border-top py-4 mt-5">
+    <div class="container-xl d-flex flex-wrap justify-content-between align-items-center gap-2 small text-muted">
+      <span><strong>LIBERA-TE</strong> — Espacio de expresión y apoyo comunitario</span>
+      <span>Respeta a la comunidad • Comparte con empatía</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

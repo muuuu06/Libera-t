@@ -1,0 +1,87 @@
+contenido,category,is_hidden
+"Te entiendo mucho, cargar con todo eso al mismo tiempo cansa bastante, pero vas a poder.",apoyo,0
+Hablarlo aquí ya es un buen paso. No tienes que resolverlo todo hoy.,apoyo,0
+"Ánimo, a mí también me pasó algo parecido y con el tiempo se va sintiendo más ligero.",apoyo,0
+"Tómate un respiro aunque sea de 15 minutos, a veces parar ayuda a ordenar la cabeza.",apoyo,0
+"Gracias por animarte a contar esto, aquí nadie te juzga.",apoyo,0
+"Qué valiente de tu parte compartirlo, ojalá pronto encuentres calma.",apoyo,0
+"No estás solo en esto, si quieres desahogarte más veces aquí estamos.",apoyo,0
+"Date tiempo para procesar lo que sientes, es parte del proceso.",apoyo,0
+"Un paso a la vez también cuenta como avanzar, no te exijas tanto.",apoyo,0
+Ojalá las cosas mejoren en tu casa y en tus estudios esta semana.,apoyo,0
+A mí me ayudó hablar con alguien de confianza cuando estaba así.,apoyo,0
+"Qué buen consejo, muchas gracias por escribirlo con tanta empatía.",apoyo,0
+"Te mando un abrazo a la distancia, vas a salir adelante de esto.",apoyo,0
+Es súper válido sentirse cansado cuando estás dando lo mejor de ti.,apoyo,0
+"Aunque hoy parezca cuesta arriba, ya has superado días difíciles antes.",apoyo,0
+"Me alegra que hayas tenido el valor de escribirlo, sacar lo que pesa ayuda.",apoyo,0
+"Si necesitas hablar o distraerte un rato, aquí hay gente que te escucha.",apoyo,0
+"No te castigues tanto por equivocarte, todos aprendemos a los golpes a veces.",apoyo,0
+Qué paciencia tienes para seguir intentando a pesar de todo.,apoyo,0
+"Respira hondo, hoy solo enfócate en terminar lo más urgente y descansar.",apoyo,0
+Tu esfuerzo sí vale aunque ahorita no veas los resultados completos.,apoyo,0
+Ojalá encuentres pronto ese respiro que tanto necesitas.,apoyo,0
+Qué bonito leer palabras con tanta consideración hacia los demás.,apoyo,0
+A veces pedir ayuda es la decisión más madura que podemos tomar.,apoyo,0
+Te admiro por seguir adelante incluso cuando no tienes ganas.,apoyo,0
+"No tienes que ser perfecto todo el tiempo, haz lo que puedas hoy.",apoyo,0
+"Mucho ánimo con lo que estás pasando, ojalá esta etapa pase rápido.",apoyo,0
+Se nota que te importa mucho y por eso te duele tanto.,apoyo,0
+¿A qué hora suele pasar eso o en qué momento te sientes más así?,neutro,0
+Yo también estoy pasando por una etapa parecida en este ciclo.,neutro,0
+Creo que podrías comentarlo con calma cuando tengas un momento libre.,neutro,0
+¿Alguien más ha sentido algo similar últimamente?,neutro,0
+"Entiendo tu punto, aunque en mi caso fue un poco diferente.",neutro,0
+A veces cambiar de rutina un par de días ayuda a ver las cosas distinto.,neutro,0
+¿Eso te pasa más entre semana o los fines de semana?,neutro,0
+En mi facultad también cambiamos de horario hace poco y se siente raro.,neutro,0
+Cada persona maneja esos cambios a su propio ritmo.,neutro,0
+¿Ya conversaste de eso con alguien cercano o todavía no?,neutro,0
+A mí me tocó vivir algo parecido el año pasado.,neutro,0
+Depende mucho de cómo esté el ambiente en casa en esos momentos.,neutro,0
+¿Qué es lo que más te cuesta de esa situación ahorita?,neutro,0
+Es un tema bastante común entre estudiantes y personas que trabajan.,neutro,0
+Tal vez si lo anotas te ayude a verlo más claro.,neutro,0
+¿Hace cuánto tiempo vienes sintiéndote así?,neutro,0
+En esos casos a veces conviene esperar un par de días antes de decidir.,neutro,0
+"No sé bien qué decirte, pero leí completo lo que pusiste.",neutro,0
+"Déjate de quejar, así es la vida de los adultos y nadie te va a tener pena.",invalidacion,1
+"Qué exagerado eres, otros tienen problemas de verdad y no andan así.",invalidacion,1
+"Eso no es nada, deja de dramatizar por tonterías.",invalidacion,1
+"Por favor, no hagas un mundo de algo tan simple.",invalidacion,1
+"Todos pasan por eso, deja de hacerte la víctima.",invalidacion,1
+"Exageras demasiado, hay gente que la pasa peor todos los días.",invalidacion,1
+"Deja de hacerte el sufrido, por cualquier cosa ya estás llorando.",invalidacion,1
+"Eso pasa todos los días, no es para tanto drama.",invalidacion,1
+"Deja de buscar lástima, hay gente con cosas mucho más graves.",invalidacion,1
+Qué novela te armas por algo tan básico.,invalidacion,1
+"No seas tan sensible, todo te afecta como si fuera el fin del mundo.",invalidacion,1
+"Deja de victimizarte, así no vas a resolver nada.",invalidacion,1
+"Qué falta de calle, eso le pasa a cualquiera y no anda quejándose.",invalidacion,1
+"Ya supéralo, es ridículo que sigas dándole vueltas a lo mismo.",invalidacion,1
+"No tienes motivos reales para estar así, solo quieres llamar la atención.",invalidacion,1
+"Deja de exagerar, otros trabajan y estudian el doble y no andan diciendo nada.",invalidacion,1
+"Qué quejoso eres, siempre buscas un problema donde no lo hay.",invalidacion,1
+"A nadie le importa ese drama, madura un poco.",invalidacion,1
+"Nadie te va a salvar, deja de llorar y ponte las pilas.",negativo,1
+"Por eso te dejaron, por andar llorando en todos lados.",negativo,1
+"Eres un ridículo, mejor cállate y no escribas tonterías.",negativo,1
+"Qué asco de comentario, solo buscas llamar la atención dando lástima.",negativo,1
+"Das pena, nadie quiere leer tus quejas constantes.",negativo,1
+"Eres un inútil, por eso siempre te sale todo mal.",negativo,1
+Mejor desaparece de aquí si solo vas a molestar.,negativo,1
+"Qué tonto eres, es obvio que fue tu culpa desde el principio.",negativo,1
+Me cae mal la gente tan quejumbrosa y patética como tú.,negativo,1
+Ojalá te vaya peor por andar hablando así.,negativo,1
+"Eres un idiota, no sabes ni lo que dices.",negativo,1
+"Qué patético eres, das vergüenza ajena leyendo esto.",negativo,1
+"Cállate un rato, nadie te pidió que vinieras a dar lástima.",negativo,1
+"Eres un fracaso, con esa actitud nunca vas a lograr nada.",negativo,1
+"Qué basura de publicación, pierdo mi tiempo leyendo esto.",negativo,1
+"Eres un imbécil, por eso nadie te aguanta.",negativo,1
+Ojalá nunca cambies para que sigas sufriendo por terco.,negativo,1
+"Qué estúpido eres, solo dices tonterías sin sentido.",negativo,1
+Das asco con esa actitud tan mediocre y resentida.,negativo,1
+Lárgate de aquí si solo vas a tirar mala vibra.,negativo,1
+"Eres un perdedor, siempre haciéndote el tonto.",negativo,1
+"Qué desagradable eres, nadie quiere tener cerca a alguien así.",negativo,1

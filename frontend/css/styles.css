@@ -1,0 +1,277 @@
+:root {
+  --bg-hero: #d8edff;
+  --bg-surface: #ffffff;
+  --bg-soft: #f1f5f9;
+  --text-main: #0f172a;
+  --text-muted-custom: #475569;
+  --accent-blue: #1d4ed8;
+  --accent-blue-hover: #1e40af;
+  --border-subtle: #e2e8f0;
+}
+
+body {
+  background-color: #f8fafc;
+  color: var(--text-main);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.fw-black {
+  font-weight: 900;
+}
+
+.py-lg-6 {
+  padding-top: 4.5rem !important;
+  padding-bottom: 4.5rem !important;
+}
+
+/* Marca inclinada estilo Brainly */
+.brand-badge {
+  background-color: #0f172a;
+  color: #ffffff !important;
+  padding: 0.3rem 0.75rem;
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+  transform: skewX(-10deg);
+  display: inline-block;
+}
+
+/* Buscador en navbar */
+.search-pill {
+  background-color: var(--bg-soft);
+  border-radius: 999px;
+  max-width: 480px;
+}
+
+.search-pill .form-control:focus {
+  box-shadow: none;
+}
+
+.nav-link-upper {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--text-main);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav-link-upper:hover {
+  color: var(--accent-blue);
+}
+
+.btn-cta-outline {
+  border: 2px solid var(--accent-blue);
+  color: var(--accent-blue);
+  background-color: #ffffff;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.btn-cta-outline:hover {
+  background-color: var(--accent-blue);
+  color: #ffffff;
+}
+
+/* Hero grande */
+.hero-brainly {
+  background: linear-gradient(135deg, #d8edff 0%, #e8f4ff 60%, #dbeafe 100%);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.hero-title {
+  font-size: clamp(2.3rem, 4.8vw, 3.85rem);
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  color: #0f172a;
+}
+
+.hero-subtitle {
+  font-size: 1.06rem;
+  line-height: 1.6;
+  color: #1e293b;
+  max-width: 560px;
+}
+
+.hero-search-pill {
+  max-width: 560px;
+}
+
+.hero-search-btn {
+  width: 46px;
+  height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-quote-card {
+  background-color: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(255, 255, 255, 1);
+  transition: transform 0.2s ease;
+}
+
+.hero-quote-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Pills de temas */
+.topic-pill {
+  background-color: var(--bg-soft);
+  color: #334155;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: all 0.15s ease;
+}
+
+.topic-pill:hover {
+  background-color: #e2e8f0;
+  color: #0f172a;
+}
+
+.topic-pill.active {
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+/* Caja de bloqueo sin sesión */
+.auth-gate-box {
+  background-color: #f8fafc;
+  border: 1px dashed #cbd5e1;
+}
+
+/* Tarjetas de confesiones */
+.confession-card {
+  border: 1px solid var(--border-subtle);
+  border-radius: 1.15rem;
+  background-color: var(--bg-surface);
+  transition: box-shadow 0.18s ease, transform 0.18s ease;
+}
+
+.confession-card:hover {
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+  transform: translateY(-2px);
+}
+
+.confession-body {
+  white-space: pre-line;
+  line-height: 1.65;
+  font-size: 1.02rem;
+  color: #1e293b;
+  overflow-wrap: anywhere;
+}
+
+.comments-panel {
+  background-color: #f8fafc;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom-left-radius: 1.15rem;
+  border-bottom-right-radius: 1.15rem;
+}
+
+
+/* ==================== ESTILOS DE LOGIN / REGISTRO ==================== */
+.auth-shell {
+  min-height: calc(100vh - 76px);
+  background: linear-gradient(135deg, #d8edff 0%, #eef6ff 55%, #f8fafc 100%);
+}
+
+.auth-card {
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 1.5rem;
+  background-color: #ffffff;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+}
+
+.auth-tabs {
+  background-color: #f1f5f9;
+  padding: 0.35rem;
+  border-radius: 999px;
+}
+
+.auth-tab-btn {
+  border: 0;
+  background: transparent;
+  color: #475569;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 999px;
+  padding: 0.55rem 1rem;
+  transition: all 0.18s ease;
+}
+
+.auth-tab-btn.active {
+  background-color: #0f172a;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+}
+
+.attempt-dots {
+  display: inline-flex;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.attempt-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #cbd5e1;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.attempt-dot.used {
+  background-color: #dc2626;
+  transform: scale(1.1);
+}
+
+.form-control-soft {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 0.72rem 1rem;
+  border-radius: 0.85rem;
+}
+
+.form-control-soft:focus {
+  background-color: #ffffff;
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 0.2rem rgba(29, 78, 216, 0.12);
+}
+
+#confessionTitle {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  font-weight: 500;
+}
+
+#confessionTitle:focus {
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+#btnResetTitleAuto {
+  font-size: 0.85rem;
+  padding-inline: 0.75rem;
+}
+
+#titleCounter {
+  font-variant-numeric: tabular-nums;
+}
+
+.js-comment-item:has(.js-comment-reveal) {
+  background-color: #fffdf5 !important;
+  border-color: #f3d27a !important;
+}
+
+@media (max-width: 576px) {
+  .confession-card .p-4,
+  .confession-card .comments-panel {
+    padding: 1rem !important;
+  }
+
+  .comment-form .form-control {
+    min-width: 0;
+  }
+}

@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+psycopg[binary]
+python-dotenv
+passlib[bcrypt]
+pandas
+scikit-learn
