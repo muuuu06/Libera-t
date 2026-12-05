@@ -2,7 +2,7 @@ from typing import Optional
 from fastapi import APIRouter, HTTPException, Query, status
 from pydantic import BaseModel, Field
 import psycopg
-from db import get_connection
+from backend.db import get_connection
 
 router = APIRouter(prefix="/confessions", tags=["Confesiones"])
 

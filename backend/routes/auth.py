@@ -2,8 +2,7 @@ from fastapi import APIRouter, HTTPException, status
 from pydantic import BaseModel, Field
 import psycopg
 import bcrypt
-from db import get_connection
-
+from backend.db import get_connection
 router = APIRouter(tags=["Autenticación"])
 
 
