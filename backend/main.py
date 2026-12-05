@@ -3,9 +3,9 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
-from routes.auth import router as auth_router
-from routes.confessions import router as confessions_router
-from routes.comments import router as comments_router
+from backend.routes.auth import router as auth_router
+from backend.routes.confessions import router as confessions_router
+from backend.routes.comments import router as comments_router
 
 app = FastAPI(title="Confesiones API")
 
